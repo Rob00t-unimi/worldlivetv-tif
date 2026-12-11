@@ -2,6 +2,16 @@
 
 A lightweight IPTV client for **Android TV** (built for **Firestick with LineageOS** and **TV Input Framework / Live Channels** compatible devices) that natively runs the **WorldLiveTV** Python resolver engine without requiring Kodi.
 
+## Download & Install (Prebuilt APK)
+
+Download the latest ready-to-install APK from [**GitHub Releases**](https://github.com/Rob00t-unimi/worldlivetv-tif/releases/latest) (no compilation needed):
+
+- **On Android TV / Firestick**: sideload the downloaded `.apk` via Downloader, Send Files to TV, or USB.
+- **Via ADB**:
+  ```bash
+  adb install -r worldlivetv-tif-v*.apk
+  ```
+
 ---
 
 ## Credits & Upstream Source
